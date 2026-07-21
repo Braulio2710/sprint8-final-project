@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project was completed as the final assignment for **Sprint 7** of the **TripleTen Data Analytics Bootcamp**.
+This project was completed as the final assignment for **Sprint 8** of the **TripleTen Data Analytics Bootcamp**.
 
 The objective was to identify the customer behavior factors most strongly associated with annual revenue generated on **NovaRetail+**, a large Latin American ecommerce platform. The analysis focused on exploring relationships between behavioral, demographic, and business variables to generate actionable insights for the Growth & Retention team.
 
