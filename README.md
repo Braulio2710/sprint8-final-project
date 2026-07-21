@@ -1,4 +1,4 @@
-# 📊 Sprint 7 Final Project – Customer Behavior Drivers Analysis
+# 📊 Sprint 8 Final Project – Customer Behavior Drivers Analysis
 
 ## 📌 Project Overview
 
